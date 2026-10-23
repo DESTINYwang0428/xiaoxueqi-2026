@@ -1,0 +1,8 @@
+{
+	"appId": "com.school.smarthome",
+	"appName": "智能家居",
+	"webDir": "dist",
+	"server": {
+		"cleartext": true
+	}
+}

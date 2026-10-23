@@ -1,0 +1,6 @@
+path: C:/Users/W/Desktop/小学期/Miniconda_Test/uav_fire_dataset
+train: images/train
+val: images/val
+
+nc: 2
+names: ['drone' ,'fire_extinguisher']

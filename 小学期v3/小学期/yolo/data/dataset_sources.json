@@ -1,0 +1,52 @@
+{
+  "sources": [
+    {
+      "target_label": "drone",
+      "name": "Seraphim Drone Detection Dataset",
+      "provider": "Hugging Face",
+      "url": "https://huggingface.co/datasets/lgrzybowski/seraphim-drone-detection-dataset",
+      "format_note": "Review the dataset card, export images and bounding boxes into YOLO format, then map the class to drone.",
+      "license_check_required": true
+    },
+    {
+      "target_label": "drone",
+      "name": "Drone Detection datasets",
+      "provider": "Roboflow Universe",
+      "url": "https://universe.roboflow.com/search?q=class%3Adrone",
+      "format_note": "Pick one dataset with enough near-ground drone examples and export as YOLOv8.",
+      "license_check_required": true
+    },
+    {
+      "target_label": "drone",
+      "name": "Long-Range Drone Detection Dataset",
+      "provider": "iMAPLE / Drexel University",
+      "url": "https://research.coe.drexel.edu/ece/imaple/long-range-drone-detection-dataset/",
+      "format_note": "Useful for small distant drone samples; convert annotations to the smart_home.yaml class index.",
+      "license_check_required": true
+    },
+    {
+      "target_label": "fire_extinguisher",
+      "name": "FireExtinguisher Dataset",
+      "provider": "Roboflow Universe",
+      "url": "https://universe.roboflow.com/fire-extinguisher/fireextinguisher-z5atr",
+      "format_note": "Export as YOLOv8 and map extinguisher/fire-extinguisher classes to fire_extinguisher.",
+      "license_check_required": true
+    },
+    {
+      "target_label": "fire_extinguisher",
+      "name": "FireSafetyNet",
+      "provider": "Zenodo",
+      "url": "https://zenodo.org/records/13358169",
+      "format_note": "Use fire safety equipment images for real building scenes; keep only extinguisher boxes for this class.",
+      "license_check_required": true
+    },
+    {
+      "target_label": "fire_extinguisher",
+      "name": "Fire extinguisher detection",
+      "provider": "Roboflow Universe / Projet 3A",
+      "url": "https://universe.roboflow.com/projet-3a/fire-extinguisher-detection",
+      "format_note": "Small validation-friendly dataset; export as YOLOv8 and merge into train/val folders.",
+      "license_check_required": true
+    }
+  ]
+}

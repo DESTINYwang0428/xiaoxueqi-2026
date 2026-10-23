@@ -1,0 +1,9 @@
+path: C:/Users/MSN/Desktop/小学期/yolo/datasets/smart-home-objects
+train: images/train
+val: images/val
+
+names:
+  0: person
+  1: drone
+  2: fire_extinguisher
+  3: light_bulb

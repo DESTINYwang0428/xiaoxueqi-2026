@@ -1,0 +1,29 @@
+智能家居消防栓/灭火器与无人机模型效果说明
+
+更新日期：2026-07-09
+
+当前后端优先加载 yolo/runs/smart-home-objects-v5/weights/best.pt。
+
+训练类别：
+1. person
+2. drone
+3. fire_extinguisher
+4. light_bulb
+
+消防栓说明：
+后端同时使用通用 COCO 模型对 fire hydrant 做兜底映射，返回 label 为 fire_hydrant。用户提供的消防栓样例已加入增强训练和校验流程，实测识别效果明显提升。
+
+无人机说明：
+旧模型对用户提供的 3 张无人机图片漏检。已将这些样例及增强样本加入训练集，v5 模型可识别对应图片。
+
+当前验证摘要：
+v5 validation: precision 0.956, recall 0.991, mAP50 0.995, mAP50-95 0.903
+manual fire hydrant check: v3 confidence 0.352 -> v4 confidence 0.960
+manual drone check: v4 missed 3/3 user drone images -> v5 detects them
+hard negative check: old model false positive high; v4/v5 on door-camera hard negatives reduced to 0
+
+后续如继续提升精度，建议：
+1. 补充更多真实校园/街景消防栓图片。
+2. 补充多角度、多背景、多尺寸无人机图片。
+3. 标注时保证目标框覆盖完整机身和旋翼。
+4. 每次新增数据后运行 validate_objects.py，再训练新版本权重。

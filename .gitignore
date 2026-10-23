@@ -1,0 +1,79 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ---------- 虚拟环境 ----------
+.venv/
+venv/
+env/
+ENV/
+site-packages/
+
+# ---------- Node / 前端 ----------
+node_modules/
+.next/
+.nuxt/
+.cache/
+coverage/
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# ---------- Android / Gradle ----------
+.gradle/
+.android-maven-cache/
+local.properties
+*.apk
+*.jar
+
+# ---------- IDE ----------
+.idea/
+.vs/
+.vscode/
+*.iml
+*.suo
+*.user
+
+# ---------- 模型权重 ----------
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.h5
+*.ckpt
+*.tflite
+
+# ---------- 数据集与运行时上传 ----------
+**/datasets/
+**/raw/
+**/uploads/
+**/runs/
+
+# ---------- 压缩包 ----------
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.gz
+
+# ---------- 课程文档 ----------
+*.pptx
+*.docx
+*.xlsx
+*.pdf
+
+# ---------- 系统 ----------
+.DS_Store
+Thumbs.db
+desktop.ini
